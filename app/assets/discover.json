@@ -1,7 +1,7 @@
 {
  "format": "bookit-discover",
  "version": 1,
- "built": "2026-11-23",
+ "built": "2026-11-30",
  "trending": [
   {
    "key": "/works/OL17930368W",
@@ -9,39 +9,15 @@
    "author": "James Clear",
    "year": 2016,
    "cover": 12539702,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
    "key": "/works/OL2010879W",
    "title": "Rich Dad, Poor Dad",
    "author": "Robert T. Kiyosaki",
-   "year": 1990,
-   "cover": 8315603,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL1968368W",
-   "title": "The 48 Laws of Power",
-   "author": "Robert Greene",
-   "year": 1998,
-   "cover": 6424160,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL82563W",
-   "title": "Harry Potter and the Philosopher's Stone",
-   "author": "J. K. Rowling",
    "year": 1997,
-   "cover": 15155833,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL21640039W",
-   "title": "The Psychology of Money",
-   "author": "Morgan Housel",
-   "year": 2020,
-   "cover": 10389354,
-   "reason": "monthly"
+   "cover": 8315603,
+   "reason": "weekly"
   },
   {
    "key": "/works/OL5735363W",
@@ -49,79 +25,15 @@
    "author": "Suzanne Collins",
    "year": 2008,
    "cover": 12646537,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL25740044W",
-   "title": "Esquire's The New Rules for Men",
-   "author": "Esquire",
-   "year": 2016,
-   "cover": 15123375,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL27310398W",
-   "title": "Haunting Adeline",
-   "author": "H. D. Carlton",
-   "year": 2021,
-   "cover": 12992962,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL18108064W",
-   "title": "Can't Hurt Me",
-   "author": "David Goggins",
-   "year": 2018,
-   "cover": 8305903,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL24390422W",
-   "title": "Twisted Love",
-   "author": "Ana Huang",
-   "year": 2021,
-   "cover": 12940491,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL19761410W",
-   "title": "The Laws of Human Nature",
+   "key": "/works/OL1968368W",
+   "title": "The 48 Laws of Power",
    "author": "Robert Greene",
-   "year": 2018,
-   "cover": 10170095,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17590212W",
-   "title": "The Subtle Art of Not Giving a F*ck",
-   "author": "Mark Manson",
-   "year": 2016,
-   "cover": 8231990,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL15992072W",
-   "title": "Thinking, Fast and Slow",
-   "author": "Daniel Kahneman",
-   "year": 2011,
-   "cover": 13290711,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL25436364W",
-   "title": "The Mountain Is You",
-   "author": "Brianna Wiest",
-   "year": 2020,
-   "cover": 13838236,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL8483260W",
-   "title": "Diary of a Wimpy Kid",
-   "author": "Jeff Kinney",
-   "year": 2007,
-   "cover": 14376136,
-   "reason": "monthly"
+   "year": 1998,
+   "cover": 6424160,
+   "reason": "weekly"
   },
   {
    "key": "/works/OL43426400W",
@@ -129,31 +41,55 @@
    "author": "Suzanne Collins",
    "year": 2025,
    "cover": 14847912,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL20646061W",
-   "title": "A Good Girl's Guide to Murder",
-   "author": "Holly Jackson",
-   "year": 2019,
-   "cover": 13156188,
-   "reason": "monthly"
+   "key": "/works/OL82563W",
+   "title": "Harry Potter and the Philosopher's Stone",
+   "author": "J. K. Rowling",
+   "year": 1997,
+   "cover": 15155833,
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL1968364W",
-   "title": "The Art of Seduction",
+   "key": "/works/OL21640039W",
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "year": 2020,
+   "cover": 10389354,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27310398W",
+   "title": "Haunting Adeline",
+   "author": "H. D. Carlton",
+   "year": 2021,
+   "cover": 12992962,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25740044W",
+   "title": "Esquire's The New Rules for Men",
+   "author": "Esquire",
+   "year": 2016,
+   "cover": 15123375,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19761410W",
+   "title": "The Laws of Human Nature",
    "author": "Robert Greene",
-   "year": 2001,
-   "cover": 917840,
-   "reason": "monthly"
+   "year": 2018,
+   "cover": 10170095,
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL19096402W",
-   "title": "The Silent Patient",
-   "author": "Alex Michaelides",
-   "year": 2018,
-   "cover": 9407338,
-   "reason": "monthly"
+   "key": "/works/OL24390422W",
+   "title": "Twisted Love",
+   "author": "Ana Huang",
+   "year": 2021,
+   "cover": 12940491,
+   "reason": "weekly"
   },
   {
    "key": "/works/OL492658W",
@@ -161,279 +97,7 @@
    "author": "Rick Riordan",
    "year": 2005,
    "cover": 7239831,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL5720023W",
-   "title": "Twilight",
-   "author": "Stephenie Meyer",
-   "year": 2005,
-   "cover": 12641977,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL20068530W",
-   "title": "Verity",
-   "author": "Colleen Hoover",
-   "year": 2018,
-   "cover": 8747160,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL38128674W",
-   "title": "Lights Out",
-   "author": "Navessa Allen",
-   "year": 2024,
-   "cover": 14641117,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL39181496W",
-   "title": "The Let Them Theory",
-   "author": "Mel Robbins",
-   "year": 2024,
-   "cover": 15165806,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL19744000W",
-   "title": "嫌われる勇気",
-   "author": "Ichirō Kishimi, Fumitake Koga",
-   "year": 2013,
-   "cover": 10873626,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL1874705W",
-   "title": "How to Talk to Anyone",
-   "author": "Leil Lowndes",
-   "year": 1999,
-   "cover": 58950,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL42975424W",
-   "title": "Can We Be Strangers Again?",
-   "author": "Shrijeet Shandilya",
-   "year": 2024,
-   "cover": 15073759,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL24542623W",
-   "title": "Better Than the Movies",
-   "author": "Lynn Painter",
-   "year": 2021,
-   "cover": 11182600,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL24178205W",
-   "title": "The Love Hypothesis",
-   "author": "Ali Hazelwood",
-   "year": 2021,
-   "cover": 10601402,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL27729743W",
-   "title": "The Housemaid",
-   "author": "Freida McFadden",
-   "year": 2022,
-   "cover": 15105883,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17370186W",
-   "title": "A Little Life",
-   "author": "Hanya Yanagihara",
-   "year": 2008,
-   "cover": 12065783,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17352669W",
-   "title": "A Court of Thorns and Roses",
-   "author": "Sarah J. Maas",
-   "year": 2013,
-   "cover": 15254465,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL257943W",
-   "title": "A Game of Thrones",
-   "author": "George R. R. Martin",
-   "year": 1996,
-   "cover": 9269962,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL28952677W",
-   "title": "Icebreaker",
-   "author": "Hannah Grace",
-   "year": 2020,
-   "cover": 13180728,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL29226517W",
-   "title": "Fourth Wing",
-   "author": "Rebecca Yarros",
-   "year": 2023,
-   "cover": 14407898,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL18020194W",
-   "title": "It Ends With Us",
-   "author": "Colleen Hoover",
-   "year": 2012,
-   "cover": 10473609,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL43254128W",
-   "title": "The Art of Being Alone",
-   "author": "Renuka Gavrani",
-   "year": 2023,
-   "cover": 15272672,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17713267W",
-   "title": "Deep Work",
-   "author": "Cal Newport",
-   "year": 2016,
-   "cover": 7988607,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL16014245W",
-   "title": "Shatter Me",
-   "author": "Tahereh Mafi",
-   "year": 2011,
-   "cover": 6974992,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL5727686W",
-   "title": "The Power of Now",
-   "author": "Eckhart Tolle",
-   "year": 1997,
-   "cover": 551262,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL25515697W",
-   "title": "Twisted Games",
-   "author": "Ana Huang",
-   "year": 2021,
-   "cover": 12821465,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL22454503W",
-   "title": "Until Love Sets Us Apart",
-   "author": "Aditya Nighhot",
-   "year": 2018,
-   "cover": 10466612,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17850410W",
-   "title": "The Cruel Prince",
-   "author": "Holly Black",
-   "year": 2018,
-   "cover": 8361789,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL36168612W",
-   "title": "Noches Blancas",
-   "author": "Fiódor Dostoievski",
-   "year": 2020,
-   "cover": 15152176,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL27297240W",
-   "title": "Hunting Adeline",
-   "author": "H. D. Carlton",
-   "year": 2021,
-   "cover": 14614757,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17356883W",
-   "title": "Red Queen",
-   "author": "Victoria Aveyard",
-   "year": 2015,
-   "cover": 7434883,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL82536W",
-   "title": "Harry Potter and the Prisoner of Azkaban",
-   "author": "J. K. Rowling",
-   "year": 1999,
-   "cover": 10580435,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL34224558W",
-   "title": "Never Lie",
-   "author": "Freida McFadden",
-   "year": 2022,
-   "cover": 13198561,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL1037811W",
-   "title": "Wings of Fire",
-   "author": "A. P. J. Abdul Kalam",
-   "year": 1999,
-   "cover": 9153819,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL1878267W",
-   "title": "Emotional Intelligence",
-   "author": "Daniel Goleman",
-   "year": 1995,
-   "cover": 1359485,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17075811W",
-   "title": "Sapiens",
-   "author": "Yuval Noah Harari",
-   "year": 2011,
-   "cover": 8634250,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL82537W",
-   "title": "Harry Potter and the Chamber of Secrets",
-   "author": "J. K. Rowling",
-   "year": 1998,
-   "cover": 15158664,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL36196411W",
-   "title": "White Nights",
-   "author": "Fiódor Dostoievski",
-   "year": 2016,
-   "cover": 14598226,
-   "reason": "monthly"
-  },
-  {
-   "key": "/works/OL17864836W",
-   "title": "Cadáver exquisito",
-   "author": "Agustina Bazterrica",
-   "year": 2015,
-   "cover": 8169547,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
    "key": "/works/OL5735360W",
@@ -441,15 +105,127 @@
    "author": "Suzanne Collins",
    "year": 2009,
    "cover": 12646539,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL5782000W",
-   "title": "A Thousand Splendid Suns",
-   "author": "Khaled Hosseini",
+   "key": "/works/OL17590212W",
+   "title": "The Subtle Art of Not Giving a F*ck",
+   "author": "Mark Manson",
+   "year": 2016,
+   "cover": 8231990,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL8483260W",
+   "title": "Diary of a Wimpy Kid",
+   "author": "Jeff Kinney",
    "year": 2007,
-   "cover": 8579790,
-   "reason": "monthly"
+   "cover": 14376136,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL20646061W",
+   "title": "A Good Girl's Guide to Murder",
+   "author": "Holly Jackson",
+   "year": 2019,
+   "cover": 13156188,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL20716197W",
+   "title": "The Ballad of Songbirds and Snakes",
+   "author": "Suzanne Collins",
+   "year": 2020,
+   "cover": 14421833,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL18108064W",
+   "title": "Can't Hurt Me",
+   "author": "David Goggins",
+   "year": 2018,
+   "cover": 8305903,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5720023W",
+   "title": "Twilight",
+   "author": "Stephenie Meyer",
+   "year": 2005,
+   "cover": 12641977,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25436364W",
+   "title": "The Mountain Is You",
+   "author": "Brianna Wiest",
+   "year": 2020,
+   "cover": 13838236,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19096402W",
+   "title": "The Silent Patient",
+   "author": "Alex Michaelides",
+   "year": 2018,
+   "cover": 9407338,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17076473W",
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "year": 2014,
+   "cover": 7316188,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL15992072W",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "year": 2011,
+   "cover": 13290711,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1968364W",
+   "title": "The Art of Seduction",
+   "author": "Robert Greene",
+   "year": 2001,
+   "cover": 917840,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL24542623W",
+   "title": "Better Than the Movies",
+   "author": "Lynn Painter",
+   "year": 2021,
+   "cover": 11182600,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL36168612W",
+   "title": "Noches Blancas",
+   "author": "Fiódor Dostoievski",
+   "year": 2020,
+   "cover": 15152176,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL36196411W",
+   "title": "White Nights",
+   "author": "Fiódor Dostoievski",
+   "year": 2016,
+   "cover": 14598226,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL4461578W",
+   "title": "Trading in the zone",
+   "author": "Mark Douglas",
+   "year": 2000,
+   "cover": 460625,
+   "reason": "weekly"
   },
   {
    "key": "/works/OL25291486W",
@@ -457,23 +233,79 @@
    "author": "Patrick King",
    "year": 2020,
    "cover": 11983442,
-   "reason": "monthly"
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL36733687W",
-   "title": "The Deal / The Mistake / The Score / The Goal / The Legacy",
-   "author": "Elle Kennedy",
-   "year": 2021,
-   "cover": 15217419,
-   "reason": "monthly"
+   "key": "/works/OL16014245W",
+   "title": "Shatter Me",
+   "author": "Tahereh Mafi",
+   "year": 2011,
+   "cover": 6974992,
+   "reason": "weekly"
   },
   {
-   "key": "/works/OL25037516W",
-   "title": "$100M Offers",
-   "author": "Alex Hormozi",
+   "key": "/works/OL29226517W",
+   "title": "Fourth Wing",
+   "author": "Rebecca Yarros",
+   "year": 2023,
+   "cover": 14407898,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27729743W",
+   "title": "The Housemaid",
+   "author": "Freida McFadden",
+   "year": 2022,
+   "cover": 15105883,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1874705W",
+   "title": "How to Talk to Anyone",
+   "author": "Leil Lowndes",
+   "year": 1999,
+   "cover": 58950,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5782000W",
+   "title": "A Thousand Splendid Suns",
+   "author": "Khaled Hosseini",
+   "year": 2007,
+   "cover": 8579790,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1037811W",
+   "title": "Wings of Fire",
+   "author": "A. P. J. Abdul Kalam",
+   "year": 1999,
+   "cover": 9153819,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL38128674W",
+   "title": "Lights Out",
+   "author": "Navessa Allen",
+   "year": 2024,
+   "cover": 14641117,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25515697W",
+   "title": "Twisted Games",
+   "author": "Ana Huang",
    "year": 2021,
-   "cover": 11948182,
-   "reason": "monthly"
+   "cover": 12821465,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL44770832W",
+   "title": "I cannot say goodbye to you",
+   "author": "Rithvik Singh",
+   "year": 2025,
+   "cover": 15286644,
+   "reason": "weekly"
   },
   {
    "key": "/works/OL20234863W",
@@ -481,7 +313,175 @@
    "author": "Kathleen Glasgow",
    "year": 2000,
    "cover": 8888850,
-   "reason": "monthly"
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27297240W",
+   "title": "Hunting Adeline",
+   "author": "H. D. Carlton",
+   "year": 2021,
+   "cover": 14614757,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL46532784W",
+   "title": "the morning after",
+   "author": "Hayley Grace",
+   "year": 2026,
+   "cover": 15283316,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL492647W",
+   "title": "The Titan's Curse",
+   "author": "Rick Riordan",
+   "year": 2007,
+   "cover": 14601475,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5781992W",
+   "title": "The Kite Runner",
+   "author": "Khaled Hosseini",
+   "year": 2003,
+   "cover": 14846827,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17352669W",
+   "title": "A Court of Thorns and Roses",
+   "author": "Sarah J. Maas",
+   "year": 2013,
+   "cover": 15254465,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19744000W",
+   "title": "嫌われる勇気",
+   "author": "Ichirō Kishimi, Fumitake Koga",
+   "year": 2013,
+   "cover": 10873626,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17864836W",
+   "title": "Cadáver exquisito",
+   "author": "Agustina Bazterrica",
+   "year": 2015,
+   "cover": 8169547,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL42975424W",
+   "title": "Can We Be Strangers Again?",
+   "author": "Shrijeet Shandilya",
+   "year": 2024,
+   "cover": 15073759,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27203W",
+   "title": "The Four Agreements",
+   "author": "Don Miguel Ruiz",
+   "year": 1997,
+   "cover": 924521,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL2392330W",
+   "title": "Goals! How to Get Everything You Want--Faster Than You Ever Thought Possible",
+   "author": "Brian Tracy",
+   "year": 2003,
+   "cover": 831356,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17356883W",
+   "title": "Red Queen",
+   "author": "Victoria Aveyard",
+   "year": 2015,
+   "cover": 7434883,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL18020194W",
+   "title": "It Ends With Us",
+   "author": "Colleen Hoover",
+   "year": 2012,
+   "cover": 10473609,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL14908941W",
+   "title": "Mockingjay",
+   "author": "Suzanne Collins",
+   "year": 2010,
+   "cover": 12646459,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL22454503W",
+   "title": "Until Love Sets Us Apart",
+   "author": "Aditya Nighhot",
+   "year": 2018,
+   "cover": 10466612,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL20068530W",
+   "title": "Verity",
+   "author": "Colleen Hoover",
+   "year": 2018,
+   "cover": 8747160,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL43254128W",
+   "title": "The Art of Being Alone",
+   "author": "Renuka Gavrani",
+   "year": 2023,
+   "cover": 15272672,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17850410W",
+   "title": "The Cruel Prince",
+   "author": "Holly Black",
+   "year": 2018,
+   "cover": 8361789,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL24178205W",
+   "title": "The Love Hypothesis",
+   "author": "Ali Hazelwood",
+   "year": 2021,
+   "cover": 10601402,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17370186W",
+   "title": "A Little Life",
+   "author": "Hanya Yanagihara",
+   "year": 2008,
+   "cover": 12065783,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL39181496W",
+   "title": "The Let Them Theory",
+   "author": "Mel Robbins",
+   "year": 2024,
+   "cover": 15165806,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL29515951W",
+   "title": "Broken",
+   "author": "Willow Winters",
+   "year": 2016,
+   "cover": 13772660,
+   "reason": "weekly"
   }
  ],
  "bestsellers": [
@@ -619,6 +619,14 @@
    "author": "Andy Weir",
    "year": 2011,
    "cover": 11447888,
+   "reason": "bestseller"
+  },
+  {
+   "key": "/works/OL20965973W",
+   "title": "The Midnight Library",
+   "author": "Matt Haig",
+   "year": 2020,
+   "cover": 10313767,
    "reason": "bestseller"
   },
   {
@@ -1502,6 +1510,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/herodotus_histories_g-c-macaulay/master/images/cover.jpg"
   },
   {
+   "id": "marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff",
+   "title": "In Search of Lost Time",
+   "author": "Marcel Proust",
+   "stars": 2,
+   "page": "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff",
+   "epub": "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff/downloads/marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff/master/images/cover.jpg"
+  },
+  {
    "id": "james-stephens_irish-fairy-tales",
    "title": "Irish Fairy Tales",
    "author": "James Stephens",
@@ -2240,13 +2257,13 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/ivan-turgenev_fathers-and-children_constance-garnett/master/images/cover.jpg"
   },
   {
-   "id": "jules-verne_from-the-earth-to-the-moon_ward-lock-co",
+   "id": "jules-verne_from-the-earth-to-the-moon_louis-mercier",
    "title": "From the Earth to the Moon",
    "author": "Jules Verne",
    "stars": 1,
-   "page": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/ward-lock-co",
-   "epub": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/ward-lock-co/downloads/jules-verne_from-the-earth-to-the-moon_ward-lock-co.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/jules-verne_from-the-earth-to-the-moon_ward-lock-co/master/images/cover.jpg"
+   "page": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/louis-mercier",
+   "epub": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/louis-mercier/downloads/jules-verne_from-the-earth-to-the-moon_louis-mercier.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/jules-verne_from-the-earth-to-the-moon_louis-mercier/master/images/cover.jpg"
   },
   {
    "id": "rabindranath-tagore_gitanjali",
@@ -2301,15 +2318,6 @@
    "page": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father",
    "epub": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father/downloads/george-macdonald_if-i-had-a-father.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/george-macdonald_if-i-had-a-father/master/images/cover.jpg"
-  },
-  {
-   "id": "marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff",
-   "title": "In Search of Lost Time",
-   "author": "Marcel Proust",
-   "stars": 1,
-   "page": "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff",
-   "epub": "https://standardebooks.org/ebooks/marcel-proust/in-search-of-lost-time/c-k-scott-moncrieff/downloads/marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/marcel-proust_in-search-of-lost-time_c-k-scott-moncrieff/master/images/cover.jpg"
   },
   {
    "id": "ambrose-bierce_in-the-midst-of-life",
@@ -2681,13 +2689,13 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/henryk-sienkiewicz_quo-vadis_jeremiah-curtin/master/images/cover.jpg"
   },
   {
-   "id": "jules-verne_round-the-moon_ward-lock-co",
+   "id": "jules-verne_round-the-moon_louis-mercier",
    "title": "Round the Moon",
    "author": "Jules Verne",
    "stars": 1,
-   "page": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/ward-lock-co",
-   "epub": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/ward-lock-co/downloads/jules-verne_round-the-moon_ward-lock-co.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/jules-verne_round-the-moon_ward-lock-co/master/images/cover.jpg"
+   "page": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier",
+   "epub": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/downloads/jules-verne_round-the-moon_louis-mercier.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/jules-verne_round-the-moon_louis-mercier/master/images/cover.jpg"
   },
   {
    "id": "a-n-afanasyev_russian-folktales_leonard-a-magnus",
@@ -4371,6 +4379,15 @@
    "page": "https://standardebooks.org/ebooks/jules-verne/an-antarctic-mystery/frances-cashel-hoey",
    "epub": "https://standardebooks.org/ebooks/jules-verne/an-antarctic-mystery/frances-cashel-hoey/downloads/jules-verne_an-antarctic-mystery_frances-cashel-hoey.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/jules-verne_an-antarctic-mystery_frances-cashel-hoey/master/images/cover.jpg"
+  },
+  {
+   "id": "david-hume_an-enquiry-concerning-the-principles-of-morals",
+   "title": "An Enquiry Concerning the Principles of Morals",
+   "author": "David Hume",
+   "stars": 0,
+   "page": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals",
+   "epub": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/david-hume_an-enquiry-concerning-the-principles-of-morals.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/david-hume_an-enquiry-concerning-the-principles-of-morals/master/images/cover.jpg"
   },
   {
    "id": "oscar-wilde_an-ideal-husband",
