@@ -1,7 +1,7 @@
 {
  "format": "bookit-discover",
  "version": 1,
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "trending": [
   {
    "key": "/works/OL17930368W",
@@ -36,11 +36,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL43426400W",
-   "title": "Sunrise on the Reaping",
-   "author": "Suzanne Collins",
-   "year": 2025,
-   "cover": 14847912,
+   "key": "/works/OL21640039W",
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "year": 2020,
+   "cover": 10389354,
    "reason": "weekly"
   },
   {
@@ -52,19 +52,19 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL21640039W",
-   "title": "The Psychology of Money",
-   "author": "Morgan Housel",
-   "year": 2020,
-   "cover": 10389354,
-   "reason": "weekly"
-  },
-  {
    "key": "/works/OL27310398W",
    "title": "Haunting Adeline",
    "author": "H. D. Carlton",
    "year": 2021,
    "cover": 12992962,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL43426400W",
+   "title": "Sunrise on the Reaping",
+   "author": "Suzanne Collins",
+   "year": 2025,
+   "cover": 14847912,
    "reason": "weekly"
   },
   {
@@ -76,14 +76,6 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL19761410W",
-   "title": "The Laws of Human Nature",
-   "author": "Robert Greene",
-   "year": 2018,
-   "cover": 10170095,
-   "reason": "weekly"
-  },
-  {
    "key": "/works/OL24390422W",
    "title": "Twisted Love",
    "author": "Ana Huang",
@@ -92,75 +84,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL492658W",
-   "title": "The Lightning Thief",
-   "author": "Rick Riordan",
-   "year": 2005,
-   "cover": 7239831,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL5735360W",
-   "title": "Catching Fire",
-   "author": "Suzanne Collins",
-   "year": 2009,
-   "cover": 12646539,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17590212W",
-   "title": "The Subtle Art of Not Giving a F*ck",
-   "author": "Mark Manson",
-   "year": 2016,
-   "cover": 8231990,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL8483260W",
-   "title": "Diary of a Wimpy Kid",
-   "author": "Jeff Kinney",
-   "year": 2007,
-   "cover": 14376136,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL20646061W",
-   "title": "A Good Girl's Guide to Murder",
-   "author": "Holly Jackson",
-   "year": 2019,
-   "cover": 13156188,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL20716197W",
-   "title": "The Ballad of Songbirds and Snakes",
-   "author": "Suzanne Collins",
-   "year": 2020,
-   "cover": 14421833,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL18108064W",
-   "title": "Can't Hurt Me",
-   "author": "David Goggins",
+   "key": "/works/OL19761410W",
+   "title": "The Laws of Human Nature",
+   "author": "Robert Greene",
    "year": 2018,
-   "cover": 8305903,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL5720023W",
-   "title": "Twilight",
-   "author": "Stephenie Meyer",
-   "year": 2005,
-   "cover": 12641977,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25436364W",
-   "title": "The Mountain Is You",
-   "author": "Brianna Wiest",
-   "year": 2020,
-   "cover": 13838236,
+   "cover": 10170095,
    "reason": "weekly"
   },
   {
@@ -172,14 +100,6 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL17076473W",
-   "title": "Red Rising",
-   "author": "Pierce Brown",
-   "year": 2014,
-   "cover": 7316188,
-   "reason": "weekly"
-  },
-  {
    "key": "/works/OL15992072W",
    "title": "Thinking, Fast and Slow",
    "author": "Daniel Kahneman",
@@ -188,123 +108,27 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL1968364W",
-   "title": "The Art of Seduction",
-   "author": "Robert Greene",
-   "year": 2001,
-   "cover": 917840,
+   "key": "/works/OL492658W",
+   "title": "The Lightning Thief",
+   "author": "Rick Riordan",
+   "year": 2005,
+   "cover": 7239831,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL24542623W",
-   "title": "Better Than the Movies",
-   "author": "Lynn Painter",
-   "year": 2021,
-   "cover": 11182600,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL36168612W",
-   "title": "Noches Blancas",
-   "author": "Fiódor Dostoievski",
-   "year": 2020,
-   "cover": 15152176,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL36196411W",
-   "title": "White Nights",
-   "author": "Fiódor Dostoievski",
-   "year": 2016,
-   "cover": 14598226,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL4461578W",
-   "title": "Trading in the zone",
-   "author": "Mark Douglas",
-   "year": 2000,
-   "cover": 460625,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25291486W",
-   "title": "Read People Like a Book",
-   "author": "Patrick King",
-   "year": 2020,
-   "cover": 11983442,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL16014245W",
-   "title": "Shatter Me",
-   "author": "Tahereh Mafi",
-   "year": 2011,
-   "cover": 6974992,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL29226517W",
-   "title": "Fourth Wing",
-   "author": "Rebecca Yarros",
-   "year": 2023,
-   "cover": 14407898,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL27729743W",
-   "title": "The Housemaid",
-   "author": "Freida McFadden",
-   "year": 2022,
-   "cover": 15105883,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL1874705W",
-   "title": "How to Talk to Anyone",
-   "author": "Leil Lowndes",
-   "year": 1999,
-   "cover": 58950,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL5782000W",
-   "title": "A Thousand Splendid Suns",
-   "author": "Khaled Hosseini",
+   "key": "/works/OL8483260W",
+   "title": "Diary of a Wimpy Kid",
+   "author": "Jeff Kinney",
    "year": 2007,
-   "cover": 8579790,
+   "cover": 14376136,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL1037811W",
-   "title": "Wings of Fire",
-   "author": "A. P. J. Abdul Kalam",
-   "year": 1999,
-   "cover": 9153819,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL38128674W",
-   "title": "Lights Out",
-   "author": "Navessa Allen",
-   "year": 2024,
-   "cover": 14641117,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25515697W",
-   "title": "Twisted Games",
-   "author": "Ana Huang",
-   "year": 2021,
-   "cover": 12821465,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL44770832W",
-   "title": "I cannot say goodbye to you",
-   "author": "Rithvik Singh",
-   "year": 2025,
-   "cover": 15286644,
+   "key": "/works/OL18108064W",
+   "title": "Can't Hurt Me",
+   "author": "David Goggins",
+   "year": 2018,
+   "cover": 8305903,
    "reason": "weekly"
   },
   {
@@ -316,91 +140,51 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL27297240W",
-   "title": "Hunting Adeline",
-   "author": "H. D. Carlton",
-   "year": 2021,
-   "cover": 14614757,
+   "key": "/works/OL17590212W",
+   "title": "The Subtle Art of Not Giving a F*ck",
+   "author": "Mark Manson",
+   "year": 2016,
+   "cover": 8231990,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL46532784W",
-   "title": "the morning after",
-   "author": "Hayley Grace",
-   "year": 2026,
-   "cover": 15283316,
+   "key": "/works/OL20646061W",
+   "title": "A Good Girl's Guide to Murder",
+   "author": "Holly Jackson",
+   "year": 2019,
+   "cover": 13156188,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL492647W",
-   "title": "The Titan's Curse",
-   "author": "Rick Riordan",
-   "year": 2007,
-   "cover": 14601475,
+   "key": "/works/OL25436364W",
+   "title": "The Mountain Is You",
+   "author": "Brianna Wiest",
+   "year": 2020,
+   "cover": 13838236,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL5781992W",
-   "title": "The Kite Runner",
+   "key": "/works/OL5782000W",
+   "title": "A Thousand Splendid Suns",
    "author": "Khaled Hosseini",
-   "year": 2003,
-   "cover": 14846827,
+   "year": 2007,
+   "cover": 8579790,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL17352669W",
-   "title": "A Court of Thorns and Roses",
-   "author": "Sarah J. Maas",
-   "year": 2013,
-   "cover": 15254465,
+   "key": "/works/OL24542623W",
+   "title": "Better Than the Movies",
+   "author": "Lynn Painter",
+   "year": 2021,
+   "cover": 11182600,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL19744000W",
-   "title": "嫌われる勇気",
-   "author": "Ichirō Kishimi, Fumitake Koga",
-   "year": 2013,
-   "cover": 10873626,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17864836W",
-   "title": "Cadáver exquisito",
-   "author": "Agustina Bazterrica",
-   "year": 2015,
-   "cover": 8169547,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL42975424W",
-   "title": "Can We Be Strangers Again?",
-   "author": "Shrijeet Shandilya",
-   "year": 2024,
-   "cover": 15073759,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL27203W",
-   "title": "The Four Agreements",
-   "author": "Don Miguel Ruiz",
-   "year": 1997,
-   "cover": 924521,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL2392330W",
-   "title": "Goals! How to Get Everything You Want--Faster Than You Ever Thought Possible",
-   "author": "Brian Tracy",
-   "year": 2003,
-   "cover": 831356,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17356883W",
-   "title": "Red Queen",
-   "author": "Victoria Aveyard",
-   "year": 2015,
-   "cover": 7434883,
+   "key": "/works/OL20716197W",
+   "title": "The Ballad of Songbirds and Snakes",
+   "author": "Suzanne Collins",
+   "year": 2020,
+   "cover": 14421833,
    "reason": "weekly"
   },
   {
@@ -412,11 +196,19 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL14908941W",
-   "title": "Mockingjay",
+   "key": "/works/OL5735360W",
+   "title": "Catching Fire",
    "author": "Suzanne Collins",
-   "year": 2010,
-   "cover": 12646459,
+   "year": 2009,
+   "cover": 12646539,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL29226517W",
+   "title": "Fourth Wing",
+   "author": "Rebecca Yarros",
+   "year": 2023,
+   "cover": 14407898,
    "reason": "weekly"
   },
   {
@@ -428,43 +220,91 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL20068530W",
-   "title": "Verity",
-   "author": "Colleen Hoover",
-   "year": 2018,
-   "cover": 8747160,
+   "key": "/works/OL5720023W",
+   "title": "Twilight",
+   "author": "Stephenie Meyer",
+   "year": 2005,
+   "cover": 12641977,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL43254128W",
-   "title": "The Art of Being Alone",
-   "author": "Renuka Gavrani",
-   "year": 2023,
-   "cover": 15272672,
+   "key": "/works/OL1968364W",
+   "title": "The Art of Seduction",
+   "author": "Robert Greene",
+   "year": 2001,
+   "cover": 917840,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL17850410W",
-   "title": "The Cruel Prince",
-   "author": "Holly Black",
-   "year": 2018,
-   "cover": 8361789,
+   "key": "/works/OL16014245W",
+   "title": "Shatter Me",
+   "author": "Tahereh Mafi",
+   "year": 2011,
+   "cover": 6974992,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL24178205W",
-   "title": "The Love Hypothesis",
-   "author": "Ali Hazelwood",
+   "key": "/works/OL17864836W",
+   "title": "Cadáver exquisito",
+   "author": "Agustina Bazterrica",
+   "year": 2015,
+   "cover": 8169547,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17352669W",
+   "title": "A Court of Thorns and Roses",
+   "author": "Sarah J. Maas",
+   "year": 2013,
+   "cover": 15254465,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL257943W",
+   "title": "A Game of Thrones",
+   "author": "George R. R. Martin",
+   "year": 1996,
+   "cover": 9269962,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL28952677W",
+   "title": "Icebreaker",
+   "author": "Hannah Grace",
+   "year": 2020,
+   "cover": 13180728,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27729743W",
+   "title": "The Housemaid",
+   "author": "Freida McFadden",
+   "year": 2022,
+   "cover": 15105883,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25037516W",
+   "title": "$100M Offers",
+   "author": "Alex Hormozi",
    "year": 2021,
-   "cover": 10601402,
+   "cover": 11948182,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL17370186W",
-   "title": "A Little Life",
-   "author": "Hanya Yanagihara",
-   "year": 2008,
-   "cover": 12065783,
+   "key": "/works/OL1874705W",
+   "title": "How to Talk to Anyone",
+   "author": "Leil Lowndes",
+   "year": 1999,
+   "cover": 58950,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL4461578W",
+   "title": "Trading in the zone",
+   "author": "Mark Douglas",
+   "year": 2000,
+   "cover": 460625,
    "reason": "weekly"
   },
   {
@@ -476,11 +316,171 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL29515951W",
-   "title": "Broken",
-   "author": "Willow Winters",
+   "key": "/works/OL38128674W",
+   "title": "Lights Out",
+   "author": "Navessa Allen",
+   "year": 2024,
+   "cover": 14641117,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17850410W",
+   "title": "The Cruel Prince",
+   "author": "Holly Black",
+   "year": 2018,
+   "cover": 8361789,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL44770832W",
+   "title": "I cannot say goodbye to you",
+   "author": "Rithvik Singh",
+   "year": 2025,
+   "cover": 15286644,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1037811W",
+   "title": "Wings of Fire",
+   "author": "A. P. J. Abdul Kalam",
+   "year": 1999,
+   "cover": 9153819,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17370186W",
+   "title": "A Little Life",
+   "author": "Hanya Yanagihara",
+   "year": 2008,
+   "cover": 12065783,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL43254128W",
+   "title": "The Art of Being Alone",
+   "author": "Renuka Gavrani",
+   "year": 2023,
+   "cover": 15272672,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19744000W",
+   "title": "嫌われる勇気",
+   "author": "Ichirō Kishimi, Fumitake Koga",
+   "year": 2013,
+   "cover": 10873626,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL492646W",
+   "title": "The Sea of Monsters",
+   "author": "Rick Riordan",
+   "year": 2005,
+   "cover": 108909,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1878267W",
+   "title": "Emotional Intelligence",
+   "author": "Daniel Goleman",
+   "year": 1995,
+   "cover": 1359485,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27297240W",
+   "title": "Hunting Adeline",
+   "author": "H. D. Carlton",
+   "year": 2021,
+   "cover": 14614757,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL492647W",
+   "title": "The Titan's Curse",
+   "author": "Rick Riordan",
+   "year": 2007,
+   "cover": 14601475,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25777753W",
+   "title": "Comprehensive Textbook of Medical Physiology",
+   "author": "G. K. Pal, Pravati Pal",
    "year": 2016,
-   "cover": 13772660,
+   "cover": 13299763,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17713267W",
+   "title": "Deep Work",
+   "author": "Cal Newport",
+   "year": 2016,
+   "cover": 7988607,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17076473W",
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "year": 2014,
+   "cover": 7316188,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL36196411W",
+   "title": "White Nights",
+   "author": "Fiódor Dostoievski",
+   "year": 2016,
+   "cover": 14598226,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL45181199W",
+   "title": "Vanishing Culture",
+   "author": "Luca Messarra, Chris Freeland",
+   "year": 2026,
+   "cover": 15212970,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL492640W",
+   "title": "The Battle of the Labyrinth",
+   "author": "Rick Riordan",
+   "year": 2005,
+   "cover": 6274739,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5781992W",
+   "title": "The Kite Runner",
+   "author": "Khaled Hosseini",
+   "year": 2003,
+   "cover": 14846827,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL42975424W",
+   "title": "Can We Be Strangers Again?",
+   "author": "Shrijeet Shandilya",
+   "year": 2024,
+   "cover": 15073759,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL42430111W",
+   "title": "The Deal",
+   "author": "Elle Kennedy",
+   "year": 2000,
+   "cover": 10201611,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL28181491W",
+   "title": "God of Malice",
+   "author": "Rina Kent",
+   "year": 2022,
+   "cover": 13291765,
    "reason": "weekly"
   }
  ],
@@ -898,6 +898,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/mary-shelley_frankenstein/master/images/cover.jpg"
   },
   {
+   "id": "jane-austen_pride-and-prejudice",
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "stars": 9,
+   "page": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+   "epub": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/jane-austen_pride-and-prejudice/master/images/cover.jpg"
+  },
+  {
    "id": "hermann-hesse_siddhartha_various-translators",
    "title": "Siddhartha",
    "author": "Hermann Hesse",
@@ -923,15 +932,6 @@
    "page": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
    "epub": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/downloads/lewis-carroll_alices-adventures-in-wonderland_john-tenniel.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/lewis-carroll_alices-adventures-in-wonderland_john-tenniel/master/images/cover.jpg"
-  },
-  {
-   "id": "jane-austen_pride-and-prejudice",
-   "title": "Pride and Prejudice",
-   "author": "Jane Austen",
-   "stars": 8,
-   "page": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
-   "epub": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/jane-austen_pride-and-prejudice/master/images/cover.jpg"
   },
   {
    "id": "friedrich-nietzsche_beyond-good-and-evil_helen-zimmern",
@@ -1015,6 +1015,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/sun-tzu_the-art-of-war_lionel-giles/master/images/cover.jpg"
   },
   {
+   "id": "alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall",
+   "title": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "stars": 6,
+   "page": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall",
+   "epub": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall/downloads/alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall/master/images/cover.jpg"
+  },
+  {
    "id": "robert-w-chambers_the-king-in-yellow",
    "title": "The King in Yellow",
    "author": "Robert W. Chambers",
@@ -1060,15 +1069,6 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore/master/images/cover.jpg"
   },
   {
-   "id": "alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall",
-   "title": "The Count of Monte Cristo",
-   "author": "Alexandre Dumas",
-   "stars": 5,
-   "page": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall",
-   "epub": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall/downloads/alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/alexandre-dumas_the-count-of-monte-cristo_chapman-and-hall/master/images/cover.jpg"
-  },
-  {
    "id": "leo-tolstoy_the-kingdom-of-god-is-within-you_leo-wiener",
    "title": "The Kingdom of God Is Within You",
    "author": "Leo Tolstoy",
@@ -1076,6 +1076,15 @@
    "page": "https://standardebooks.org/ebooks/leo-tolstoy/the-kingdom-of-god-is-within-you/leo-wiener",
    "epub": "https://standardebooks.org/ebooks/leo-tolstoy/the-kingdom-of-god-is-within-you/leo-wiener/downloads/leo-tolstoy_the-kingdom-of-god-is-within-you_leo-wiener.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/leo-tolstoy_the-kingdom-of-god-is-within-you_leo-wiener/master/images/cover.jpg"
+  },
+  {
+   "id": "h-g-wells_the-time-machine",
+   "title": "The Time Machine",
+   "author": "H. G. Wells",
+   "stars": 5,
+   "page": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine",
+   "epub": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine/downloads/h-g-wells_the-time-machine.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/h-g-wells_the-time-machine/master/images/cover.jpg"
   },
   {
    "id": "edwin-a-abbott_flatland",
@@ -1184,15 +1193,6 @@
    "page": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-the-goblin",
    "epub": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-the-goblin/downloads/george-macdonald_the-princess-and-the-goblin.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/george-macdonald_the-princess-and-the-goblin/master/images/cover.jpg"
-  },
-  {
-   "id": "h-g-wells_the-time-machine",
-   "title": "The Time Machine",
-   "author": "H. G. Wells",
-   "stars": 4,
-   "page": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine",
-   "epub": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine/downloads/h-g-wells_the-time-machine.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/h-g-wells_the-time-machine/master/images/cover.jpg"
   },
   {
    "id": "h-g-wells_the-war-of-the-worlds",
@@ -1573,6 +1573,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/t-s-eliot_poetry/master/images/cover.jpg"
   },
   {
+   "id": "agatha-christie_poirot-investigates",
+   "title": "Poirot Investigates",
+   "author": "Agatha Christie",
+   "stars": 2,
+   "page": "https://standardebooks.org/ebooks/agatha-christie/poirot-investigates",
+   "epub": "https://standardebooks.org/ebooks/agatha-christie/poirot-investigates/downloads/agatha-christie_poirot-investigates.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/agatha-christie_poirot-investigates/master/images/cover.jpg"
+  },
+  {
    "id": "mark-twain_roughing-it",
    "title": "Roughing It",
    "author": "Mark Twain",
@@ -1753,6 +1762,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/edgar-allan-poe_the-narrative-of-arthur-gordon-pym-of-nantucket/master/images/cover.jpg"
   },
   {
+   "id": "charles-darwin_the-origin-of-species",
+   "title": "The Origin of Species",
+   "author": "Charles Darwin",
+   "stars": 2,
+   "page": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species",
+   "epub": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/downloads/charles-darwin_the-origin-of-species.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/charles-darwin_the-origin-of-species/master/images/cover.jpg"
+  },
+  {
    "id": "gaston-leroux_the-phantom-of-the-opera_alexander-teixeira-de-mattos",
    "title": "The Phantom of the Opera",
    "author": "Gaston Leroux",
@@ -1841,6 +1859,15 @@
    "page": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz",
    "epub": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz/downloads/l-frank-baum_the-wonderful-wizard-of-oz.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/l-frank-baum_the-wonderful-wizard-of-oz/master/images/cover.jpg"
+  },
+  {
+   "id": "apsley-cherry-garrard_the-worst-journey-in-the-world",
+   "title": "The Worst Journey in the World",
+   "author": "Apsley Cherry-Garrard",
+   "stars": 2,
+   "page": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world",
+   "epub": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/downloads/apsley-cherry-garrard_the-worst-journey-in-the-world.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/apsley-cherry-garrard_the-worst-journey-in-the-world/master/images/cover.jpg"
   },
   {
    "id": "f-scott-fitzgerald_this-side-of-paradise",
@@ -2644,15 +2671,6 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/maria-lowell_poetry/master/images/cover.jpg"
   },
   {
-   "id": "agatha-christie_poirot-investigates",
-   "title": "Poirot Investigates",
-   "author": "Agatha Christie",
-   "stars": 1,
-   "page": "https://standardebooks.org/ebooks/agatha-christie/poirot-investigates",
-   "epub": "https://standardebooks.org/ebooks/agatha-christie/poirot-investigates/downloads/agatha-christie_poirot-investigates.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/agatha-christie_poirot-investigates/master/images/cover.jpg"
-  },
-  {
    "id": "mark-twain_puddnhead-wilson",
    "title": "Pudd’nhead Wilson",
    "author": "Mark Twain",
@@ -2921,6 +2939,15 @@
    "page": "https://standardebooks.org/ebooks/carey-rockwell/stand-by-for-mars",
    "epub": "https://standardebooks.org/ebooks/carey-rockwell/stand-by-for-mars/downloads/carey-rockwell_stand-by-for-mars.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/carey-rockwell_stand-by-for-mars/master/images/cover.jpg"
+  },
+  {
+   "id": "andre-norton_star-born",
+   "title": "Star Born",
+   "author": "Andre Norton",
+   "stars": 1,
+   "page": "https://standardebooks.org/ebooks/andre-norton/star-born",
+   "epub": "https://standardebooks.org/ebooks/andre-norton/star-born/downloads/andre-norton_star-born.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/andre-norton_star-born/master/images/cover.jpg"
   },
   {
    "id": "lewis-carroll_sylvie-and-bruno",
@@ -3292,6 +3319,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/thiruvalluvar_the-kural_v-v-s-aiyar/master/images/cover.jpg"
   },
   {
+   "id": "mary-shelley_the-last-man",
+   "title": "The Last Man",
+   "author": "Mary Shelley",
+   "stars": 1,
+   "page": "https://standardebooks.org/ebooks/mary-shelley/the-last-man",
+   "epub": "https://standardebooks.org/ebooks/mary-shelley/the-last-man/downloads/mary-shelley_the-last-man.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/mary-shelley_the-last-man/master/images/cover.jpg"
+  },
+  {
    "id": "laurence-sterne_the-life-and-opinions-of-tristram-shandy-gentleman",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
@@ -3407,15 +3443,6 @@
    "page": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant",
    "epub": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant/downloads/homer_the-odyssey_william-cullen-bryant.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/homer_the-odyssey_william-cullen-bryant/master/images/cover.jpg"
-  },
-  {
-   "id": "charles-darwin_the-origin-of-species",
-   "title": "The Origin of Species",
-   "author": "Charles Darwin",
-   "stars": 1,
-   "page": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species",
-   "epub": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/downloads/charles-darwin_the-origin-of-species.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/charles-darwin_the-origin-of-species/master/images/cover.jpg"
   },
   {
    "id": "hilaire-belloc_the-path-to-rome",
@@ -3625,6 +3652,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/paul-laurence-dunbar_the-uncalled/master/images/cover.jpg"
   },
   {
+   "id": "charles-darwin_the-voyage-of-the-beagle",
+   "title": "The Voyage of the Beagle",
+   "author": "Charles Darwin",
+   "stars": 1,
+   "page": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle",
+   "epub": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/downloads/charles-darwin_the-voyage-of-the-beagle.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/charles-darwin_the-voyage-of-the-beagle/master/images/cover.jpg"
+  },
+  {
    "id": "hugh-lofting_the-voyages-of-doctor-dolittle",
    "title": "The Voyages of Doctor Dolittle",
    "author": "Hugh Lofting",
@@ -3695,15 +3731,6 @@
    "page": "https://standardebooks.org/ebooks/s-fowler-wright/the-world-below",
    "epub": "https://standardebooks.org/ebooks/s-fowler-wright/the-world-below/downloads/s-fowler-wright_the-world-below.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/s-fowler-wright_the-world-below/master/images/cover.jpg"
-  },
-  {
-   "id": "apsley-cherry-garrard_the-worst-journey-in-the-world",
-   "title": "The Worst Journey in the World",
-   "author": "Apsley Cherry-Garrard",
-   "stars": 1,
-   "page": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world",
-   "epub": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/downloads/apsley-cherry-garrard_the-worst-journey-in-the-world.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/apsley-cherry-garrard_the-worst-journey-in-the-world/master/images/cover.jpg"
   },
   {
    "id": "jerome-k-jerome_three-men-in-a-boat",
@@ -3830,6 +3857,15 @@
    "page": "https://standardebooks.org/ebooks/walter-scott/waverley",
    "epub": "https://standardebooks.org/ebooks/walter-scott/waverley/downloads/walter-scott_waverley.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/walter-scott_waverley/master/images/cover.jpg"
+  },
+  {
+   "id": "a-a-milne_when-we-were-very-young",
+   "title": "When We Were Very Young",
+   "author": "A. A. Milne",
+   "stars": 1,
+   "page": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young",
+   "epub": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/a-a-milne_when-we-were-very-young.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/a-a-milne_when-we-were-very-young/master/images/cover.jpg"
   },
   {
    "id": "george-macdonald_within-and-without",
@@ -9403,15 +9439,6 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/edgar-lee-masters_spoon-river-anthology/master/images/cover.jpg"
   },
   {
-   "id": "andre-norton_star-born",
-   "title": "Star Born",
-   "author": "Andre Norton",
-   "stars": 0,
-   "page": "https://standardebooks.org/ebooks/andre-norton/star-born",
-   "epub": "https://standardebooks.org/ebooks/andre-norton/star-born/downloads/andre-norton_star-born.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/andre-norton_star-born/master/images/cover.jpg"
-  },
-  {
    "id": "andre-norton_star-hunter",
    "title": "Star Hunter",
    "author": "Andre Norton",
@@ -11518,6 +11545,15 @@
    "cover": "https://raw.githubusercontent.com/standardebooks/jack-london_the-iron-heel/master/images/cover.jpg"
   },
   {
+   "id": "ann-radcliffe_the-italian",
+   "title": "The Italian",
+   "author": "Ann Radcliffe",
+   "stars": 0,
+   "page": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian",
+   "epub": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/ann-radcliffe_the-italian/master/images/cover.jpg"
+  },
+  {
    "id": "alan-sullivan_the-jade-god",
    "title": "The Jade God",
    "author": "Alan Sullivan",
@@ -11624,15 +11660,6 @@
    "page": "https://standardebooks.org/ebooks/anthony-trollope/the-last-chronicle-of-barset",
    "epub": "https://standardebooks.org/ebooks/anthony-trollope/the-last-chronicle-of-barset/downloads/anthony-trollope_the-last-chronicle-of-barset.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/anthony-trollope_the-last-chronicle-of-barset/master/images/cover.jpg"
-  },
-  {
-   "id": "mary-shelley_the-last-man",
-   "title": "The Last Man",
-   "author": "Mary Shelley",
-   "stars": 0,
-   "page": "https://standardebooks.org/ebooks/mary-shelley/the-last-man",
-   "epub": "https://standardebooks.org/ebooks/mary-shelley/the-last-man/downloads/mary-shelley_the-last-man.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/mary-shelley_the-last-man/master/images/cover.jpg"
   },
   {
    "id": "ford-madox-ford_the-last-post",
@@ -13712,15 +13739,6 @@
    "page": "https://standardebooks.org/ebooks/virginia-woolf/the-voyage-out",
    "epub": "https://standardebooks.org/ebooks/virginia-woolf/the-voyage-out/downloads/virginia-woolf_the-voyage-out.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/virginia-woolf_the-voyage-out/master/images/cover.jpg"
-  },
-  {
-   "id": "charles-darwin_the-voyage-of-the-beagle",
-   "title": "The Voyage of the Beagle",
-   "author": "Charles Darwin",
-   "stars": 0,
-   "page": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle",
-   "epub": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle/downloads/charles-darwin_the-voyage-of-the-beagle.epub?source=download",
-   "cover": "https://raw.githubusercontent.com/standardebooks/charles-darwin_the-voyage-of-the-beagle/master/images/cover.jpg"
   },
   {
    "id": "henry-seton-merriman_the-vultures",
