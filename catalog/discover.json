@@ -1,7 +1,7 @@
 {
  "format": "bookit-discover",
  "version": 1,
- "built": "2026-12-07",
+ "built": "2026-12-14",
  "trending": [
   {
    "key": "/works/OL17930368W",
@@ -20,14 +20,6 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL5735363W",
-   "title": "The Hunger Games",
-   "author": "Suzanne Collins",
-   "year": 2008,
-   "cover": 12646537,
-   "reason": "weekly"
-  },
-  {
    "key": "/works/OL1968368W",
    "title": "The 48 Laws of Power",
    "author": "Robert Greene",
@@ -36,11 +28,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL21640039W",
-   "title": "The Psychology of Money",
-   "author": "Morgan Housel",
-   "year": 2020,
-   "cover": 10389354,
+   "key": "/works/OL5735363W",
+   "title": "The Hunger Games",
+   "author": "Suzanne Collins",
+   "year": 2008,
+   "cover": 12646537,
    "reason": "weekly"
   },
   {
@@ -52,6 +44,14 @@
    "reason": "weekly"
   },
   {
+   "key": "/works/OL21640039W",
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "year": 2020,
+   "cover": 10389354,
+   "reason": "weekly"
+  },
+  {
    "key": "/works/OL27310398W",
    "title": "Haunting Adeline",
    "author": "H. D. Carlton",
@@ -60,11 +60,19 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL43426400W",
-   "title": "Sunrise on the Reaping",
-   "author": "Suzanne Collins",
-   "year": 2025,
-   "cover": 14847912,
+   "key": "/works/OL19761410W",
+   "title": "The Laws of Human Nature",
+   "author": "Robert Greene",
+   "year": 2018,
+   "cover": 10170095,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL492658W",
+   "title": "The Lightning Thief",
+   "author": "Rick Riordan",
+   "year": 2005,
+   "cover": 7239831,
    "reason": "weekly"
   },
   {
@@ -84,35 +92,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL19761410W",
-   "title": "The Laws of Human Nature",
-   "author": "Robert Greene",
-   "year": 2018,
-   "cover": 10170095,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL19096402W",
-   "title": "The Silent Patient",
-   "author": "Alex Michaelides",
-   "year": 2018,
-   "cover": 9407338,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL15992072W",
-   "title": "Thinking, Fast and Slow",
-   "author": "Daniel Kahneman",
-   "year": 2011,
-   "cover": 13290711,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL492658W",
-   "title": "The Lightning Thief",
-   "author": "Rick Riordan",
-   "year": 2005,
-   "cover": 7239831,
+   "key": "/works/OL20646061W",
+   "title": "A Good Girl's Guide to Murder",
+   "author": "Holly Jackson",
+   "year": 2019,
+   "cover": 13156188,
    "reason": "weekly"
   },
   {
@@ -124,19 +108,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL18108064W",
-   "title": "Can't Hurt Me",
-   "author": "David Goggins",
-   "year": 2018,
-   "cover": 8305903,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL20234863W",
-   "title": "Girl in Pieces",
-   "author": "Kathleen Glasgow",
-   "year": 2000,
-   "cover": 8888850,
+   "key": "/works/OL43426400W",
+   "title": "Sunrise on the Reaping",
+   "author": "Suzanne Collins",
+   "year": 2025,
+   "cover": 14847911,
    "reason": "weekly"
   },
   {
@@ -148,54 +124,6 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL20646061W",
-   "title": "A Good Girl's Guide to Murder",
-   "author": "Holly Jackson",
-   "year": 2019,
-   "cover": 13156188,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25436364W",
-   "title": "The Mountain Is You",
-   "author": "Brianna Wiest",
-   "year": 2020,
-   "cover": 13838236,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL5782000W",
-   "title": "A Thousand Splendid Suns",
-   "author": "Khaled Hosseini",
-   "year": 2007,
-   "cover": 8579790,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL24542623W",
-   "title": "Better Than the Movies",
-   "author": "Lynn Painter",
-   "year": 2021,
-   "cover": 11182600,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL20716197W",
-   "title": "The Ballad of Songbirds and Snakes",
-   "author": "Suzanne Collins",
-   "year": 2020,
-   "cover": 14421833,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL18020194W",
-   "title": "It Ends With Us",
-   "author": "Colleen Hoover",
-   "year": 2012,
-   "cover": 10473609,
-   "reason": "weekly"
-  },
-  {
    "key": "/works/OL5735360W",
    "title": "Catching Fire",
    "author": "Suzanne Collins",
@@ -204,243 +132,11 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL29226517W",
-   "title": "Fourth Wing",
-   "author": "Rebecca Yarros",
-   "year": 2023,
-   "cover": 14407898,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL22454503W",
-   "title": "Until Love Sets Us Apart",
-   "author": "Aditya Nighhot",
+   "key": "/works/OL18108064W",
+   "title": "Can't Hurt Me",
+   "author": "David Goggins",
    "year": 2018,
-   "cover": 10466612,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL5720023W",
-   "title": "Twilight",
-   "author": "Stephenie Meyer",
-   "year": 2005,
-   "cover": 12641977,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL1968364W",
-   "title": "The Art of Seduction",
-   "author": "Robert Greene",
-   "year": 2001,
-   "cover": 917840,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL16014245W",
-   "title": "Shatter Me",
-   "author": "Tahereh Mafi",
-   "year": 2011,
-   "cover": 6974992,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17864836W",
-   "title": "Cadáver exquisito",
-   "author": "Agustina Bazterrica",
-   "year": 2015,
-   "cover": 8169547,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17352669W",
-   "title": "A Court of Thorns and Roses",
-   "author": "Sarah J. Maas",
-   "year": 2013,
-   "cover": 15254465,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL257943W",
-   "title": "A Game of Thrones",
-   "author": "George R. R. Martin",
-   "year": 1996,
-   "cover": 9269962,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL28952677W",
-   "title": "Icebreaker",
-   "author": "Hannah Grace",
-   "year": 2020,
-   "cover": 13180728,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL27729743W",
-   "title": "The Housemaid",
-   "author": "Freida McFadden",
-   "year": 2022,
-   "cover": 15105883,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25037516W",
-   "title": "$100M Offers",
-   "author": "Alex Hormozi",
-   "year": 2021,
-   "cover": 11948182,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL1874705W",
-   "title": "How to Talk to Anyone",
-   "author": "Leil Lowndes",
-   "year": 1999,
-   "cover": 58950,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL4461578W",
-   "title": "Trading in the zone",
-   "author": "Mark Douglas",
-   "year": 2000,
-   "cover": 460625,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL39181496W",
-   "title": "The Let Them Theory",
-   "author": "Mel Robbins",
-   "year": 2024,
-   "cover": 15165806,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL38128674W",
-   "title": "Lights Out",
-   "author": "Navessa Allen",
-   "year": 2024,
-   "cover": 14641117,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17850410W",
-   "title": "The Cruel Prince",
-   "author": "Holly Black",
-   "year": 2018,
-   "cover": 8361789,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL44770832W",
-   "title": "I cannot say goodbye to you",
-   "author": "Rithvik Singh",
-   "year": 2025,
-   "cover": 15286644,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL1037811W",
-   "title": "Wings of Fire",
-   "author": "A. P. J. Abdul Kalam",
-   "year": 1999,
-   "cover": 9153819,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17370186W",
-   "title": "A Little Life",
-   "author": "Hanya Yanagihara",
-   "year": 2008,
-   "cover": 12065783,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL43254128W",
-   "title": "The Art of Being Alone",
-   "author": "Renuka Gavrani",
-   "year": 2023,
-   "cover": 15272672,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL19744000W",
-   "title": "嫌われる勇気",
-   "author": "Ichirō Kishimi, Fumitake Koga",
-   "year": 2013,
-   "cover": 10873626,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL492646W",
-   "title": "The Sea of Monsters",
-   "author": "Rick Riordan",
-   "year": 2005,
-   "cover": 108909,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL1878267W",
-   "title": "Emotional Intelligence",
-   "author": "Daniel Goleman",
-   "year": 1995,
-   "cover": 1359485,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL27297240W",
-   "title": "Hunting Adeline",
-   "author": "H. D. Carlton",
-   "year": 2021,
-   "cover": 14614757,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL492647W",
-   "title": "The Titan's Curse",
-   "author": "Rick Riordan",
-   "year": 2007,
-   "cover": 14601475,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL25777753W",
-   "title": "Comprehensive Textbook of Medical Physiology",
-   "author": "G. K. Pal, Pravati Pal",
-   "year": 2016,
-   "cover": 13299763,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17713267W",
-   "title": "Deep Work",
-   "author": "Cal Newport",
-   "year": 2016,
-   "cover": 7988607,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL17076473W",
-   "title": "Red Rising",
-   "author": "Pierce Brown",
-   "year": 2014,
-   "cover": 7316188,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL36196411W",
-   "title": "White Nights",
-   "author": "Fiódor Dostoievski",
-   "year": 2016,
-   "cover": 14598226,
-   "reason": "weekly"
-  },
-  {
-   "key": "/works/OL45181199W",
-   "title": "Vanishing Culture",
-   "author": "Luca Messarra, Chris Freeland",
-   "year": 2026,
-   "cover": 15212970,
+   "cover": 8305903,
    "reason": "weekly"
   },
   {
@@ -452,11 +148,267 @@
    "reason": "weekly"
   },
   {
+   "key": "/works/OL20234863W",
+   "title": "Girl in Pieces",
+   "author": "Kathleen Glasgow",
+   "year": 2000,
+   "cover": 8888850,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19096402W",
+   "title": "The Silent Patient",
+   "author": "Alex Michaelides",
+   "year": 2018,
+   "cover": 9407338,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17352669W",
+   "title": "A Court of Thorns and Roses",
+   "author": "Sarah J. Maas",
+   "year": 2013,
+   "cover": 15254465,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1037811W",
+   "title": "Wings of Fire",
+   "author": "A. P. J. Abdul Kalam",
+   "year": 1999,
+   "cover": 9153819,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL38128674W",
+   "title": "Lights Out",
+   "author": "Navessa Allen",
+   "year": 2024,
+   "cover": 14641117,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL16014245W",
+   "title": "Shatter Me",
+   "author": "Tahereh Mafi",
+   "year": 2011,
+   "cover": 6974992,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL43872278W",
+   "title": "rathri 12-nu shesham",
+   "author": "Akhil P. Dharmajan",
+   "year": 2025,
+   "cover": 15269196,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL18020194W",
+   "title": "It Ends With Us",
+   "author": "Colleen Hoover",
+   "year": 2012,
+   "cover": 10473609,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25436364W",
+   "title": "The Mountain Is You",
+   "author": "Brianna Wiest",
+   "year": 2020,
+   "cover": 13838236,
+   "reason": "weekly"
+  },
+  {
    "key": "/works/OL5781992W",
    "title": "The Kite Runner",
    "author": "Khaled Hosseini",
    "year": 2003,
    "cover": 14846827,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL46532784W",
+   "title": "the morning after",
+   "author": "Hayley Grace",
+   "year": 2026,
+   "cover": 15283316,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL15992072W",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "year": 2011,
+   "cover": 13290711,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27297240W",
+   "title": "Hunting Adeline",
+   "author": "H. D. Carlton",
+   "year": 2021,
+   "cover": 14614757,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27729743W",
+   "title": "The Housemaid",
+   "author": "Freida McFadden",
+   "year": 2022,
+   "cover": 15105883,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL39181496W",
+   "title": "The Let Them Theory",
+   "author": "Mel Robbins",
+   "year": 2024,
+   "cover": 15165806,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17356883W",
+   "title": "Red Queen",
+   "author": "Victoria Aveyard",
+   "year": 2015,
+   "cover": 7434883,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL24542623W",
+   "title": "Better Than the Movies",
+   "author": "Lynn Painter",
+   "year": 2021,
+   "cover": 11182600,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17713267W",
+   "title": "Deep Work",
+   "author": "Cal Newport",
+   "year": 2016,
+   "cover": 7988607,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5782000W",
+   "title": "A Thousand Splendid Suns",
+   "author": "Khaled Hosseini",
+   "year": 2007,
+   "cover": 8579790,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL43254128W",
+   "title": "The Art of Being Alone",
+   "author": "Renuka Gavrani",
+   "year": 2023,
+   "cover": 15272672,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL20068530W",
+   "title": "Verity",
+   "author": "Colleen Hoover",
+   "year": 2018,
+   "cover": 8747160,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17370186W",
+   "title": "A Little Life",
+   "author": "Hanya Yanagihara",
+   "year": 2008,
+   "cover": 12065783,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL27733867W",
+   "title": "It Starts with Us",
+   "author": "Colleen Hoover",
+   "year": 2022,
+   "cover": 12749873,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17850410W",
+   "title": "The Cruel Prince",
+   "author": "Holly Black",
+   "year": 2018,
+   "cover": 8361789,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL21745884W",
+   "title": "Project Hail Mary",
+   "author": "Andy Weir",
+   "year": 2021,
+   "cover": 11200092,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL20716197W",
+   "title": "The Ballad of Songbirds and Snakes",
+   "author": "Suzanne Collins",
+   "year": 2020,
+   "cover": 14421833,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL4461578W",
+   "title": "Trading in the zone",
+   "author": "Mark Douglas",
+   "year": 2000,
+   "cover": 460625,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL36196411W",
+   "title": "White Nights",
+   "author": "Fiódor Dostoievski",
+   "year": 2016,
+   "cover": 14598226,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL1968364W",
+   "title": "The Art of Seduction",
+   "author": "Robert Greene",
+   "year": 2001,
+   "cover": 917840,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25515697W",
+   "title": "Twisted Games",
+   "author": "Ana Huang",
+   "year": 2021,
+   "cover": 12821465,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL44770832W",
+   "title": "I cannot say goodbye to you",
+   "author": "Rithvik Singh",
+   "year": 2025,
+   "cover": 15286644,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL17076473W",
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "year": 2014,
+   "cover": 7316188,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL34224558W",
+   "title": "Never Lie",
+   "author": "Freida McFadden",
+   "year": 2022,
+   "cover": 13198561,
    "reason": "weekly"
   },
   {
@@ -468,19 +420,67 @@
    "reason": "weekly"
   },
   {
-   "key": "/works/OL42430111W",
-   "title": "The Deal",
-   "author": "Elle Kennedy",
-   "year": 2000,
-   "cover": 10201611,
+   "key": "/works/OL42577236W",
+   "title": "Thank You for Leaving",
+   "author": "Rithvik Singh",
+   "year": 2025,
+   "cover": 14847895,
    "reason": "weekly"
   },
   {
-   "key": "/works/OL28181491W",
-   "title": "God of Malice",
-   "author": "Rina Kent",
-   "year": 2022,
-   "cover": 13291765,
+   "key": "/works/OL1874705W",
+   "title": "How to Talk to Anyone",
+   "author": "Leil Lowndes",
+   "year": 1999,
+   "cover": 58950,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL29226517W",
+   "title": "Fourth Wing",
+   "author": "Rebecca Yarros",
+   "year": 2023,
+   "cover": 14407898,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL5720023W",
+   "title": "Twilight",
+   "author": "Stephenie Meyer",
+   "year": 2005,
+   "cover": 12641977,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL15270622W",
+   "title": "The Last Olympian",
+   "author": "Rick Riordan",
+   "year": 2008,
+   "cover": 6624107,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL19744000W",
+   "title": "嫌われる勇気",
+   "author": "Ichirō Kishimi, Fumitake Koga",
+   "year": 2013,
+   "cover": 10873626,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL25312237W",
+   "title": "Control Your Mind and Master Your Feelings",
+   "author": "Eric Robertson",
+   "year": 2019,
+   "cover": 12009823,
+   "reason": "weekly"
+  },
+  {
+   "key": "/works/OL22454503W",
+   "title": "Until Love Sets Us Apart",
+   "author": "Aditya Nighhot",
+   "year": 2018,
+   "cover": 10466612,
    "reason": "weekly"
   }
  ],
@@ -790,11 +790,11 @@
    "reason": "bestseller"
   },
   {
-   "key": "/works/OL16793865W",
-   "title": "En man som heter Ove",
+   "key": "/works/OL46915677W",
+   "title": "A Man Called Ove",
    "author": "Fredrik Backman",
-   "year": 2012,
-   "cover": 7437001,
+   "year": 2015,
+   "cover": 15524161,
    "reason": "bestseller"
   }
  ],
@@ -7880,6 +7880,15 @@
    "page": "https://standardebooks.org/ebooks/harriet-e-wilson/our-nig",
    "epub": "https://standardebooks.org/ebooks/harriet-e-wilson/our-nig/downloads/harriet-e-wilson_our-nig.epub?source=download",
    "cover": "https://raw.githubusercontent.com/standardebooks/harriet-e-wilson_our-nig/master/images/cover.jpg"
+  },
+  {
+   "id": "sutton-e-griggs_overshadowed",
+   "title": "Overshadowed",
+   "author": "Sutton E. Griggs",
+   "stars": 0,
+   "page": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed",
+   "epub": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/sutton-e-griggs_overshadowed.epub?source=download",
+   "cover": "https://raw.githubusercontent.com/standardebooks/sutton-e-griggs_overshadowed/master/images/cover.jpg"
   },
   {
    "id": "l-frank-baum_ozma-of-oz",
